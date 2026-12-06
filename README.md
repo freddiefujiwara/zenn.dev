@@ -1,67 +1,67 @@
 # zenn-content
 
-Zenn.devに投稿した技術記事を管理するリポジトリです。
+This repository stores the source files for my technical articles on Zenn.
 
-[Zenn プロフィール (freddiefujiwara)](https://zenn.dev/freddiefujiwara)
+[Zenn profile (freddiefujiwara)](https://zenn.dev/freddiefujiwara)
 
-## 記事一覧
+## Articles
 
-リポジトリ内の `articles` ディレクトリに格納されている記事の一覧です。
+The files are in `articles/`. The articles are in Japanese. The link titles below are English summaries.
 
-### Property Based Testing シリーズ
-Property Based Testing（プロパティベーステスト）に関する一連の記事です。
+### Property-based testing
+This series uses property-based testing to test a hot-water pot model.
 
-| アイコン | タイトル | トピックス | ステータス |
+| Icon | Title | Topics | Status |
 | :---: | :--- | :--- | :---: |
-| 😸 | [Property based testing を試してみよう](articles/bddab9fa450752863166.md) | fast-check, property-based-testing | 公開中 |
-| 👏 | [話題沸騰ポットに対して Property based testing を試してみる (1)蓋の開け閉め、水を充填させる](articles/2518b90ba400c7b3cbbc.md) | property-based-testing, fast-check, 話題沸騰ポット, テスト | 公開中 |
-| 🦔 | [話題沸騰ポットに対して Property based testing を試してみる (2)給湯(水)させる](articles/1102985171e27df41a9b.md) | property-based-testing, fast-check, 話題沸騰ポット, テスト | 公開中 |
-| 🌟 | [話題沸騰ポットに対して Property based testing を試してみる(3)沸騰/保温-状態遷移を考える](articles/2b756c74564301a6dfbc.md) | property-based-testing, state-machine-cat, statemachine, 話題沸騰ポット, テスト | 公開中 |
-| 😺 | [話題沸騰ポットに対して Property based testing を試してみる(4)沸騰/保温-状態遷移の実装を変更](articles/ef01e36e0b9fe6b7109e.md) | テスト, fast-check, property-based-testing, 話題沸騰ポット | 公開中 |
-| 😽 | [話題沸騰ポットに対して Property based testing を試してみる(5)未知の問題を探す](articles/3bcf23b81ac0fcb1d5ad.md) | テスト, property-based-testing, 話題沸騰ポット, fast-check, model-based-testing | 公開中 |
+| 😸 | [Try property-based testing](articles/bddab9fa450752863166.md) | fast-check, property-based-testing | Published |
+| 👏 | [Property-based testing for the hot-water pot (1): Open and close the lid, then add water](articles/2518b90ba400c7b3cbbc.md) | property-based-testing, fast-check, hot-water pot, testing | Published |
+| 🦔 | [Property-based testing for the hot-water pot (2): Dispense water](articles/1102985171e27df41a9b.md) | property-based-testing, fast-check, hot-water pot, testing | Published |
+| 🌟 | [Property-based testing for the hot-water pot (3): Model the switch between boiling and keeping warm](articles/2b756c74564301a6dfbc.md) | property-based-testing, state-machine-cat, statemachine, hot-water pot, testing | Published |
+| 😺 | [Property-based testing for the hot-water pot (4): Change how boiling and keeping warm work](articles/ef01e36e0b9fe6b7109e.md) | testing, fast-check, property-based-testing, hot-water pot | Published |
+| 😽 | [Property-based testing for the hot-water pot (5): Find bugs we did not expect](articles/3bcf23b81ac0fcb1d5ad.md) | testing, property-based-testing, hot-water pot, fast-check, model-based-testing | Published |
 
-### ソフトウェアテスト・品質保証 (QA)
-ソフトウェアテストの技法やQAエンジニアリングに関する記事です。
+### Software testing and quality assurance (QA)
+Articles on software testing methods and QA engineering.
 
-| アイコン | タイトル | トピックス | ステータス |
+| Icon | Title | Topics | Status |
 | :---: | :--- | :--- | :---: |
-| 🌊 | [実践リスクベーステスト-PRISMAメソッド-というpdfを原著者から翻訳と公開に関して許可をとって。翻訳してみました](articles/9b0eb1a4c80e58caf53d.md) | test, QAエンジニア, リスク管理, テスト | 公開中 |
-| 😺 | [ペアワイズ テストのアルゴリズムを実装して学ぼう](articles/f13452339a004263e6ce.md) | test, テスト, オールペア法, 組み合わせ, ペアワイズ法 | 公開中 |
-| 🎃 | [小規模なテキストエディタを実装しながらプログラミングとUnit testを学んでみよう](articles/652c59bf65894f2eb76d.md) | jest, javascript, text-editor, tdd | 公開中 |
+| 🌊 | [How I translated the PRISMA risk-based testing guide with the author's permission](articles/9b0eb1a4c80e58caf53d.md) | test, QA engineering, risk management, testing | Published |
+| 😺 | [Learn pairwise testing by writing the algorithm](articles/f13452339a004263e6ce.md) | test, testing, all-pairs testing, combinations, pairwise testing | Published |
+| 🎃 | [Learn to program and write unit tests by building a small text editor](articles/652c59bf65894f2eb76d.md) | jest, javascript, text-editor, tdd | Published |
 
 ### Google Apps Script (GAS)
-Google Apps Script を用いたツールの開発や高速化に関する記事です。
+Build tools with Google Apps Script and make them faster.
 
-| アイコン | タイトル | トピックス | ステータス |
+| Icon | Title | Topics | Status |
 | :---: | :--- | :--- | :---: |
-| 🗂 | [GASでGoogle Docs→Markdown APIを作ったら激遅だったので、Code.jsでやった高速化の工夫まとめ](articles/a82a79d98c2bbd.md) | gas, GoogleAppScript, API | 公開中 |
-| ⚡ | [GASでDocumentAppが遅い？CacheServiceで“体感速度”を改善する実践設計](articles/72f96c72a32018.md) | gas, googleappscripts, cache, performance | 公開中 |
-| 📌 | [マイヤーズの三角形の問題のテスト対象を google formsで作る](articles/7bc085de7e4324f8306d.md) | gas, テスト, GoogleAppsScript, googleform | 公開中 |
-| 😽 | [Google Homeを使って規則正しい生活をしたい](articles/92bb37d304c1beb0d0ea.md) | ifttt, gas, GoogleAppsScript, GoogleHome | 公開中 |
-| 🖼️ | [GASでOGP画像を自動生成する: Googleスライドをテンプレ化してPNGを返すWeb API](articles/162b0f82ed904c.md) | gas, googleappscripts, ogp, slides | 下書き |
-| 🌟 | [GAS×OpenAPIの「デバッグしづらい」を解消する、軽量APIテスターを自作した話](articles/ab2feabb6f6289.md) | gas, openapi, vue, swagger | 公開中 |
-| 📑 | [gh-pages + GASで実装するGoogle OAuth認証の実践ガイド](articles/6073d89c0c1924.md) | gh-pages, GAS, OAuth, google | 公開中 |
+| 🗂 | [How I made a slow Google Docs-to-Markdown API faster in Code.js](articles/a82a79d98c2bbd.md) | gas, GoogleAppScript, API | Published |
+| ⚡ | [Use CacheService to make a slow DocumentApp workflow feel faster](articles/72f96c72a32018.md) | gas, googleappscripts, cache, performance | Published |
+| 📌 | [Build Myers's triangle test example with Google Forms](articles/7bc085de7e4324f8306d.md) | gas, testing, GoogleAppsScript, googleform | Published |
+| 😽 | [Use Google Home to keep a daily routine](articles/92bb37d304c1beb0d0ea.md) | ifttt, gas, GoogleAppsScript, GoogleHome | Published |
+| 🖼️ | [Make Open Graph images: A Google Apps Script API that uses a Slides template and returns a PNG](articles/162b0f82ed904c.md) | gas, googleappscripts, ogp, slides | Draft |
+| 🌟 | [Build a small tool to test and debug OpenAPI calls in Google Apps Script](articles/ab2feabb6f6289.md) | gas, openapi, vue, swagger | Published |
+| 📑 | [Set up Google OAuth with GitHub Pages and Google Apps Script](articles/6073d89c0c1924.md) | gh-pages, GAS, OAuth, google | Published |
 
-### モバイルアプリ開発・CI/CD
-Flutterなどのモバイル開発や、GitHub Actions を用いた自動化に関する記事です。
+### Mobile development and CI/CD
+Build mobile apps with tools like Flutter and automate the work with GitHub Actions.
 
-| アイコン | タイトル | トピックス | ステータス |
+| Icon | Title | Topics | Status |
 | :---: | :--- | :--- | :---: |
-| 🍣 | [FlutterアプリをGitHub Actionsを使ってwebとapkを同時にbuildし公開するまで](articles/89a503744480671e2ca3.md) | Android, AndroidStudio, Flutter, PWA, GitHubActions | 公開中 |
+| 🍣 | [Build and publish a Flutter web app and APK with GitHub Actions](articles/89a503744480671e2ca3.md) | Android, AndroidStudio, Flutter, PWA, GitHubActions | Published |
 
-### Web開発 / フロントエンド
-Vue.js やフロントエンド開発に関する記事です。
+### Web front-end development
+Articles on building web apps with Vue.js and other front-end tools.
 
-| アイコン | タイトル | トピックス | ステータス |
+| Icon | Title | Topics | Status |
 | :---: | :--- | :--- | :---: |
-| 🤖 | [私が作った「Markdown→画像化」ツールを技術解説してみた](articles/7be480eef47990.md) | markdown, tips, Vue | 公開中 |
-| 💡 | [スワイプ入力（Swipe Typing）練習したくてweb app作ってみた](articles/6415b299ab55e5.md) | vue, typescript, vite, frontend | 公開中 |
+| 🤖 | [How my Markdown-to-image tool works](articles/7be480eef47990.md) | markdown, tips, Vue | Published |
+| 💡 | [Build a web app to practice swipe typing](articles/6415b299ab55e5.md) | vue, typescript, vite, frontend | Published |
 
-### その他 (Linux / データ解析 / トラブル事例)
-Linux環境でのトラブル事例やデータ解析に関する記事です。
+### Linux, data analysis, and things that went wrong
+Articles on Linux troubleshooting and data analysis.
 
-| アイコン | タイトル | トピックス | ステータス |
+| Icon | Title | Topics | Status |
 | :---: | :--- | :--- | :---: |
-| 👏 | [かんたん　Appleのヘルスデータをエクスポート、解析、csvに変換する方法](articles/253ba4875ae950f979d5.md) | Healthcare, Node.js, apple | 公開中 |
-| 🧨 | [umount 失敗のあとに rm -rf して Google Drive の中身を消した話（FUSEマウントの罠）](articles/0bab8f009ce492.md) | bash, linux, googleDrive, fuse, 事故 | 公開中 |
-| 🧠 | [JavaScriptでターミナルエディタを自作する：kilo.cポーティングの6年後レポート](articles/9a0b1de1a70c63.md) | javascript, terminal, editor, lowlevel, nodejs | 公開中 |
+| 👏 | [Export Apple Health data, analyze it, and turn it into CSV](articles/253ba4875ae950f979d5.md) | Healthcare, Node.js, apple | Published |
+| 🧨 | [What happened when I ran rm -rf after a failed umount on a Google Drive FUSE mount](articles/0bab8f009ce492.md) | bash, linux, googleDrive, fuse, incident | Published |
+| 🧠 | [Build a terminal editor in JavaScript: Six years after porting kilo.c](articles/9a0b1de1a70c63.md) | javascript, terminal, editor, lowlevel, nodejs | Published |
